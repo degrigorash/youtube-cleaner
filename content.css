@@ -1,0 +1,173 @@
+/* ============================================================
+   YouTube Cleaner — Static CSS Rules
+   ============================================================ */
+
+/* ----------------------------------------------------------
+   SHORTS — hide everywhere
+   ---------------------------------------------------------- */
+
+/* Sidebar: full & mini guide Shorts entry */
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-mini-guide-entry-renderer:has(a[title="Shorts"]) {
+  display: none !important;
+}
+
+/* Shorts shelves on homepage / subscriptions / search */
+ytd-rich-shelf-renderer[is-shorts],
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Individual short items that slip through in grids */
+ytd-rich-item-renderer:has(a[href*="/shorts/"]),
+ytd-grid-video-renderer:has(a[href*="/shorts/"]),
+ytd-video-renderer:has(a[href*="/shorts/"]),
+ytd-compact-video-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* Shorts tab on channel pages */
+yt-tab-shape[tab-title="Shorts"],
+tp-yt-paper-tab:has([tab-title="Shorts"]) {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   FILTER CHIPS ROW (top of feed)
+   Hide the bar AND its container so no empty space remains.
+   ---------------------------------------------------------- */
+
+ytd-feed-filter-chip-bar-renderer {
+  display: none !important;
+}
+
+/* The frosted glass bar YouTube renders behind the chip bar */
+#frosted-glass.with-chipbar {
+  display: none !important;
+}
+
+/* Collapse the grid header that held the chip bar */
+ytd-rich-grid-renderer > #header {
+  display: none !important;
+}
+
+/* Chip bar in search results */
+#chip-bar {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   VOICE / MIC SEARCH BUTTON
+   ---------------------------------------------------------- */
+
+#voice-search-button {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   + CREATE BUTTON (topbar)
+   ---------------------------------------------------------- */
+
+button[aria-label="Create"] {
+  display: none !important;
+}
+yt-button-shape:has(> button[aria-label="Create"]) {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   NOTIFICATIONS BELL
+   ---------------------------------------------------------- */
+
+button[aria-label="Notifications"] {
+  display: none !important;
+}
+yt-icon-button:has(> button[aria-label="Notifications"]) {
+  display: none !important;
+}
+ytd-notification-topbar-icon-renderer {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   FOOTER (About, Press, Copyright, etc.)
+   ---------------------------------------------------------- */
+
+#footer.ytd-guide-renderer,
+#guide-links-primary,
+#guide-links-secondary,
+ytd-guide-renderer #footer {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   VIDEO END SCREEN OVERLAYS ("more videos" cards)
+   ---------------------------------------------------------- */
+
+.ytp-ce-element,
+.ytp-endscreen-content,
+.ytp-ce-covering-overlay,
+.ytp-ce-element-show,
+.ytp-endscreen-previous,
+.ytp-endscreen-next,
+.videowall-endscreen {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   EXPLORE section — individual sidebar entries by title
+   ---------------------------------------------------------- */
+
+ytd-guide-entry-renderer:has(a[title="Trending"]),
+ytd-guide-entry-renderer:has(a[title="Shopping"]),
+ytd-guide-entry-renderer:has(a[title="Music"]),
+ytd-guide-entry-renderer:has(a[title="Movies"]),
+ytd-guide-entry-renderer:has(a[title="Movies & TV"]),
+ytd-guide-entry-renderer:has(a[title="Live"]),
+ytd-guide-entry-renderer:has(a[title="Gaming"]),
+ytd-guide-entry-renderer:has(a[title="News"]),
+ytd-guide-entry-renderer:has(a[title="Sports"]),
+ytd-guide-entry-renderer:has(a[title="Courses"]),
+ytd-guide-entry-renderer:has(a[title="Fashion & Beauty"]),
+ytd-guide-entry-renderer:has(a[title="Podcasts"]),
+ytd-guide-entry-renderer:has(a[title="Playables"]) {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   REPORT HISTORY — sidebar entry
+   ---------------------------------------------------------- */
+
+ytd-guide-entry-renderer:has(a[title="Report history"]) {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   "Explore" and "More from YouTube" SECTION HEADINGS
+   Hide the entire section renderer that contains these labels.
+   ---------------------------------------------------------- */
+
+ytd-guide-section-renderer:has(#guide-section-title:empty) {
+  /* Explore section often has no visible title text but shows
+     the category items; handled in JS */
+}
+
+/* Collapsible section used for Explore on some layouts —
+   only hide if it contains known explore-category entries */
+ytd-guide-collapsible-section-entry-renderer:has(a[title="Trending"]),
+ytd-guide-collapsible-section-entry-renderer:has(a[title="Shopping"]),
+ytd-guide-collapsible-section-entry-renderer:has(a[title="Gaming"]),
+ytd-guide-collapsible-section-entry-renderer:has(a[title="News"]),
+ytd-guide-collapsible-section-entry-renderer:has(a[title="Sports"]),
+ytd-guide-collapsible-section-entry-renderer:has(a[title="Podcasts"]) {
+  display: none !important;
+}
+
+/* ----------------------------------------------------------
+   SUBSCRIPTIONS PAGE — extra hiding
+   ---------------------------------------------------------- */
+
+/* Hide "Shorts" chip on subscriptions filter bar */
+yt-chip-cloud-chip-renderer:has(yt-formatted-string[title="Shorts"]) {
+  display: none !important;
+}
