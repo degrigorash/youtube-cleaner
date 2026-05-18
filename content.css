@@ -35,24 +35,26 @@ tp-yt-paper-tab:has([tab-title="Shorts"]) {
 /* ----------------------------------------------------------
    FILTER CHIPS ROW (top of feed)
    Hide the bar AND its container so no empty space remains.
+   Excludes channel pages, where the same elements render the
+   "Latest / Popular / Oldest" video sort chips we want to keep.
    ---------------------------------------------------------- */
 
-ytd-feed-filter-chip-bar-renderer {
+ytd-browse:not([page-subtype="channels"]) ytd-feed-filter-chip-bar-renderer {
   display: none !important;
 }
 
 /* The frosted glass bar YouTube renders behind the chip bar */
-#frosted-glass.with-chipbar {
+ytd-app:not(:has(ytd-browse[page-subtype="channels"])) #frosted-glass.with-chipbar {
   display: none !important;
 }
 
 /* Collapse the grid header that held the chip bar */
-ytd-rich-grid-renderer > #header {
+ytd-browse:not([page-subtype="channels"]) ytd-rich-grid-renderer > #header {
   display: none !important;
 }
 
 /* Chip bar in search results */
-#chip-bar {
+ytd-search #chip-bar {
   display: none !important;
 }
 
